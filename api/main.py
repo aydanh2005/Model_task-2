@@ -37,6 +37,11 @@ def root():
 def hello():
     return {"message": "Hello from the fashion classifier API!"}
 
+@app.get("/bye")
+def bye():
+    return {"message": "IU project"}
+
+
 
 @app.post("/predict")
 def predict(data: ImageData):
